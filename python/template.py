@@ -1,4 +1,4 @@
-from math import gcd, lcm, sqrt, log, e
+from math import gcd, lcm, isqrt, log, e
 from bisect import bisect_left, bisect_right, insort
 from collections import defaultdict, Counter, deque
 from itertools import permutations, combinations, islice
@@ -12,9 +12,9 @@ from time import time
 #sys.setrecursionlimit(250_000) # uncomment for recursion
 
 if os.path.exists("hatdog.txt"):
-    sys.stdin= open("hatdog.txt","r")
+    sys.stdin = open("hatdog.txt","r")
 
-def solve():
+def main():
     out = []
     
     I = sys.stdin.readline
@@ -23,19 +23,22 @@ def solve():
     INF = 10**18
     MOD = 10**9 + 7 #998_244_353
     
-    #._.-._.-._.-._.- start ._.-._.-._.-._.- #
+    #._.-._.-._.-._.- start ._.-._.-._.-._.-#
 
-    t = int(I())
-    for _ in range(t):
+    def solve():
         pass#ans
 
-    #._.-._.-._.-._.-  end  ._.-._.-._.-._.- #
+    #._.-._.-._.-._.-  end  ._.-._.-._.-._.-#
+
+    t = int(I())# = 1
+    for _ in range(t):
+        solve()
 
     sys.stdout.write("\n".join(map(str,out))+"\n")
 
 if __name__ == "__main__":
     start = time()
-    solve()
+    main()
     end = time()
     if os.path.exists("hatdog.txt"):
         print(end-start)
