@@ -1,4 +1,7 @@
 #include <bits/stdc++.h>
+#define umap unordered_map
+#define uset unordered_set
+
 using namespace std;
 
 using ll = long long;
