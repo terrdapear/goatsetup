@@ -30,7 +30,8 @@ def main():
 
     #._.-._.-._.-._.-  end  ._.-._.-._.-._.-#
 
-    t = int(I())# = 1
+    t = 1
+    t = int(I()) # comment if necessary
     for _ in range(t):
         solve()
 
