@@ -38,3 +38,6 @@ int main() {
 
     return 0;
 }
+
+// Give up on your dreams and die. 
+//                - Levi Ackerman
